@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/screenshots/banner.png" alt="ZOMBIE RUSH" width="100%"></p>
+<p align="center"><img src="docs/logo-on-dark.png" alt="ZOMBIE RUSH logo" width="260"></p>
 
-<h1 align="center">ZOMBIE RUSH</h1>
+<p align="center"><img src="docs/screenshots/banner.png" alt="ZOMBIE RUSH banner" width="100%"></p>
 <p align="center"><b>A fast top-down zombie survival shooter for the browser. Plain HTML5 Canvas, no frameworks, no backend.</b></p>
 <p align="center">
   <a href="https://zombie-rush-five.vercel.app/"><b>Play live: zombie-rush-five.vercel.app</b></a>
@@ -14,6 +14,33 @@
 
 ---
 
+## Screenshots
+
+### Desktop
+
+| Main menu | Gameplay |
+|---|---|
+| ![Main menu](docs/screenshots/menu.png) | ![Gameplay](docs/screenshots/gameplay.png) |
+
+| Weapon shop | Game over |
+|---|---|
+| ![Weapon shop](docs/screenshots/shop.png) | ![Game over](docs/screenshots/game-over.png) |
+
+| Pause | How to play | Settings |
+|---|---|---|
+| ![Pause](docs/screenshots/pause.png) | ![How to play](docs/screenshots/how-to-play.png) | ![Settings](docs/screenshots/settings.png) |
+
+### Mobile (landscape)
+
+| Menu | Gameplay with joystick and FIRE button |
+|---|---|
+| ![Mobile menu](docs/screenshots/mobile-menu.png) | ![Mobile gameplay](docs/screenshots/mobile-gameplay.png) |
+
+## Brand assets
+
+| Logo (transparent) | App icon |
+|---|---|
+| `docs/logo.png` | `docs/icon-512.png` |
 
 ## Overview
 
@@ -68,7 +95,7 @@ zombie-rush/
 ├── zombies.js      ZTYPES, spawnZombie(), updateZombies()
 ├── ui.js           Ads placeholders, Sfx (Web Audio), UI screens/HUD/shop, button wiring
 ├── game.js         Game: loop, input, combat, waves, rendering
-├── docs/           Screenshots used in this README
+├── docs/           Logo, icon and screenshots used in this README
 └── assets/         images/ and sounds/ (empty, reserved for future art and audio)
 ```
 
@@ -156,6 +183,7 @@ Coins earned during a run are banked when the run ends or when you quit to the m
 - Particles are capped at 150.
 - HUD values are cached, and the DOM is written only when a value actually changes.
 - The canvas is scaled for `devicePixelRatio` (capped at 2) and re-sized on every `resize` event.
+- Zombies push apart from each other so a horde spreads around the player instead of stacking.
 - Listeners are attached once at startup, and the game keeps no timers except the music interval, which is cleared on pause and game over.
 
 ## Run locally
