@@ -1,6 +1,4 @@
-<p align="center"><img src="<img width="710" height="734" alt="logo" src="<img width="512" height="512" alt="icon-512" src="https://github.com/user-attachments/assets/e7559d88-11f3-4b42-b60c-566028e0523a" />
-" />
-"></p>
+<p align="center"><img src="docs/logo-on-dark.png" alt="ZOMBIE RUSH logo" width="260"></p>
 
 <p align="center"><img src="docs/screenshots/banner.png" alt="ZOMBIE RUSH banner" width="100%"></p>
 <p align="center"><b>A fast top-down zombie survival shooter for the browser. Plain HTML5 Canvas, no frameworks, no backend.</b></p>
