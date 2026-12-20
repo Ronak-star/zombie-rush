@@ -1,0 +1,41 @@
+:root{--bg:#0b0e0c;--panel:#141a15;--line:#2a3a2c;--green:#7dff4f;--red:#e5242b;--bone:#e8e6d6;--mut:#8a9a8a}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--bone);font:16px/1.4 system-ui,Segoe UI,Roboto,sans-serif;touch-action:none}
+canvas{position:fixed;inset:0;display:block}
+.hidden{display:none!important}
+.screen{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px;overflow:auto;background:radial-gradient(ellipse at 50% 30%,#1b2a1c 0,#0b0e0c 70%)}
+.screen.dim{background:rgba(5,8,5,.82)}
+.logo{font:900 clamp(48px,12vw,110px)/.9 Impact,Haettenschweiler,'Arial Narrow Bold',sans-serif;letter-spacing:2px;margin:0;text-align:center;color:var(--bone);text-shadow:0 4px 0 #000}
+.logo span{display:block;color:var(--red);text-shadow:0 4px 0 #000,0 0 30px rgba(229,36,43,.5);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{text-shadow:0 4px 0 #000,0 0 50px rgba(229,36,43,.9)}}
+h2{font:900 clamp(30px,6vw,48px) Impact,'Arial Narrow Bold',sans-serif;margin:0 0 6px}
+.red{color:var(--red)}.green{color:var(--green)}.big{font-size:28px;margin:0}
+p{margin:0}.best{color:var(--mut)}.best b,p b{color:var(--green)}
+.btn{min-width:min(280px,80vw);padding:13px 22px;font:700 18px system-ui,sans-serif;color:var(--bone);background:var(--panel);border:2px solid var(--line);border-radius:6px;cursor:pointer;transition:transform .12s,border-color .12s,background .12s}
+.btn:hover,.btn:focus-visible{border-color:var(--green);transform:translateY(-2px);outline:none}
+.btn:active{transform:scale(.97)}
+.btn.go{background:var(--red);border-color:#ff5058;color:#fff}
+.btn.go:hover{background:#ff2f37}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.help{max-width:460px;padding-left:20px;color:var(--bone)}.help li{margin:8px 0}.help b{color:var(--green)}
+.adslot{margin-top:10px;width:min(320px,90vw);min-height:50px}
+#shopList{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:860px}
+.card{width:250px;padding:14px;background:var(--panel);border:2px solid var(--line);border-radius:8px;display:flex;flex-direction:column;gap:6px}
+.card.sel{border-color:var(--green)}
+.card h3{margin:0;font-size:20px}.card small{color:var(--mut)}
+.card .btn{min-width:0;padding:9px;font-size:15px}
+#hud{position:fixed;inset:0;pointer-events:none;padding:12px;display:flex;justify-content:space-between;align-items:flex-start;font-weight:600;text-shadow:0 1px 3px #000}
+.hud-r{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+.bar{position:relative;width:min(220px,42vw);height:20px;background:#220a0b;border:2px solid #000;border-radius:4px;overflow:hidden;margin-bottom:4px}
+.bar i{position:absolute;inset:0;width:100%;background:linear-gradient(#ff4a50,var(--red));transition:width .15s}
+.bar span{position:relative;font-size:13px;line-height:16px;padding-left:6px}
+.row b{color:var(--green)}.ammo{font:900 26px Impact,sans-serif;color:var(--bone)}.ammo.low{color:var(--red)}
+.mini{pointer-events:auto;width:40px;height:40px;border-radius:50%;border:2px solid var(--line);background:rgba(20,26,21,.8);color:var(--bone);font-weight:700}
+#banner{position:fixed;top:30%;left:0;right:0;text-align:center;font:900 clamp(36px,9vw,80px) Impact,sans-serif;color:var(--red);text-shadow:0 4px 0 #000;opacity:0;transition:opacity .4s}
+#banner.on{opacity:1}
+#touch{position:fixed;inset:0;pointer-events:none}
+#joy{position:absolute;left:24px;bottom:30px;width:130px;height:130px;border-radius:50%;background:rgba(125,255,79,.1);border:2px solid rgba(125,255,79,.4);pointer-events:auto}
+#knob{position:absolute;left:35px;top:35px;width:60px;height:60px;border-radius:50%;background:rgba(125,255,79,.45)}
+.fire{position:absolute;right:24px;bottom:34px;width:104px;height:104px;border-radius:50%;border:3px solid #ff5058;background:rgba(229,36,43,.55);color:#fff;font:900 20px Impact,sans-serif;pointer-events:auto}
+.mini.big{position:absolute;right:140px;bottom:44px;width:52px;height:52px}
+@media (prefers-reduced-motion:reduce){.logo span{animation:none}.btn{transition:none}}

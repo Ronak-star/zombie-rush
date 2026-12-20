@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>ZOMBIE RUSH</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<canvas id="game"></canvas>
+
+<div id="hud" class="hidden">
+  <div class="hud-l">
+    <div class="bar"><i id="hpFill"></i><span id="hpTxt">100</span></div>
+    <div class="row"><b id="hScore">0</b> score</div>
+    <div class="row">Wave <b id="hWave">1</b></div>
+  </div>
+  <div class="hud-r">
+    <div class="row"><b id="hCoins">0</b> coins</div>
+    <div class="row" id="hWeapon">Pistol</div>
+    <div class="ammo" id="hAmmo">12 / 12</div>
+    <button id="btnPauseHud" class="mini">II</button>
+  </div>
+  <div id="banner"></div>
+</div>
+
+<div id="touch" class="hidden">
+  <div id="joy"><div id="knob"></div></div>
+  <button id="btnReload" class="mini big">R</button>
+  <button id="btnFire" class="fire">FIRE</button>
+</div>
+
+<section id="menu" class="screen">
+  <h1 class="logo">ZOMBIE<span>RUSH</span></h1>
+  <p class="best">Best score <b id="mBest">0</b></p>
+  <button class="btn go" data-act="play">Play</button>
+  <button class="btn" data-act="shop">Weapon shop</button>
+  <button class="btn" data-act="howto">How to play</button>
+  <button class="btn" data-act="settings">Settings</button>
+  <div id="adBanner" class="adslot" aria-label="Advertisement"></div>
+</section>
+
+<section id="howto" class="screen hidden">
+  <h2>How to play</h2>
+  <ul class="help">
+    <li><b>W A S D</b> move, <b>mouse</b> aim, <b>click</b> shoot</li>
+    <li><b>R</b> reload, <b>1 2 3</b> switch weapon, <b>Esc</b> pause</li>
+    <li>Phone: left stick moves, FIRE shoots and auto-aims</li>
+    <li>Kill zombies for coins. Spend them in the shop on new weapons and upgrades.</li>
+    <li>Each wave brings more and tougher zombies. Survive as long as you can.</li>
+  </ul>
+  <button class="btn" data-act="menu">Back</button>
+</section>
+
+<section id="settings" class="screen hidden">
+  <h2>Settings</h2>
+  <button class="btn" id="tMusic">Music: on</button>
+  <button class="btn" id="tSfx">Sound effects: on</button>
+  <button class="btn" data-act="resetData">Erase saved data</button>
+  <button class="btn" data-act="menu">Back</button>
+</section>
+
+<section id="shop" class="screen hidden">
+  <h2>Weapon shop</h2>
+  <p class="best">Coins <b id="sCoins">0</b></p>
+  <div id="shopList"></div>
+  <button class="btn" data-act="menu">Back</button>
+</section>
+
+<section id="pause" class="screen hidden dim">
+  <h2>Paused</h2>
+  <button class="btn go" data-act="resume">Resume</button>
+  <button class="btn" data-act="menu">Quit to menu</button>
+</section>
+
+<section id="over" class="screen hidden dim">
+  <h2 class="red">You were overrun</h2>
+  <p class="big">Score <b id="oScore">0</b></p>
+  <p>Best <b id="oBest">0</b> &nbsp; Coins earned <b id="oCoins">0</b></p>
+  <p id="oNew" class="green hidden">New best score!</p>
+  <button class="btn go" id="btnRevive" data-act="revive">Watch ad to revive</button>
+  <button class="btn go" data-act="play">Restart</button>
+  <button class="btn" data-act="shop">Weapon shop</button>
+  <button class="btn" data-act="menu">Main menu</button>
+</section>
+
+<script src="storage.js"></script>
+<script src="weapons.js"></script>
+<script src="zombies.js"></script>
+<script src="ui.js"></script>
+<script src="game.js"></script>
+</body></html>
