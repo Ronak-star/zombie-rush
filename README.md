@@ -14,15 +14,6 @@
 
 ---
 
-## Screenshots
-
-| Main menu | Gameplay |
-|---|---|
-| ![Main menu](docs/screenshots/menu.png) | ![Gameplay](docs/screenshots/gameplay.png) |
-
-| Weapon shop | Pause |
-|---|---|
-| ![Weapon shop](docs/screenshots/shop.png) | ![Pause screen](docs/screenshots/pause.png) |
 
 ## Overview
 
